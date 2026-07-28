@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroTech Digital Services</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Chat Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">Aero<span>Tech</span></h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#signup" class="nav-btn">Sign Up</a>
+            </div>
+            <!-- Hamburger Menu for Mobile -->
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="small-text">WELCOME TO AEROTECH</p>
+            <h1>Powering Your Business <span>Into The Digital Future</span></h1>
+            <p>We provide modern digital solutions that help businesses grow, connect with customers, and succeed online.</p>
+            <div class="buttons">
+                <a href="#services" class="btn">Explore Services</a>
+                <a href="#pricing" class="btn secondary">View Plans</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1000&q=80" alt="Digital technology team">
+        </div>
+    </section>
+
+    <!-- Services Section (Unchanged from original) -->
+    <section id="services" class="section">
+        <p class="small-text">WHAT WE DO</p>
+        <h2>Our Digital Services</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>Website Design</h3>
+                <p>Modern, responsive websites that help your business stand out online.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>Graphic Design</h3>
+                <p>Creative logos, flyers, posters, and branding designs for your business.</p>
+            </div>
+            <div class="card">
+                <div class="icon">📱</div>
+                <h3>Digital Marketing</h3>
+                <p>Reach more customers and grow your brand through powerful digital marketing.</p>
+            </div>
+            <div class="card">
+                <div class="icon">💻</div>
+                <h3>Tech Solutions</h3>
+                <p>Smart digital and technology solutions for modern businesses.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Pricing Section -->
+    <section id="pricing" class="section bg-alt">
+        <p class="small-text">CHOOSE YOUR PLAN</p>
+        <h2>Transparent Pricing</h2>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <div class="price"><span>$</span>99<span>/mo</span></div>
+                <ul>
+                    <li>Basic Website Design</li>
+                    <li>Standard Hosting</li>
+                    <li>Email Support</li>
+                </ul>
+                <a href="#signup" class="btn secondary">Get Started</a>
+            </div>
+            <div class="pricing-card popular">
+                <div class="badge">Most Popular</div>
+                <h3>Professional</h3>
+                <div class="price"><span>$</span>199<span>/mo</span></div>
+                <ul>
+                    <li>Custom Website Design</li>
+                    <li>Premium Hosting & Security</li>
+                    <li>Basic SEO Setup</li>
+                    <li>Priority Chat Support</li>
+                </ul>
+                <a href="#signup" class="btn">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <div class="price">Custom</div>
+                <ul>
+                    <li>Full-Stack Development</li>
+                    <li>Advanced Digital Marketing</li>
+                    <li>Dedicated Account Manager</li>
+                    <li>24/7 Phone & Chat Support</li>
+                </ul>
+                <a href="#contact" class="btn secondary">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Sign Up Section -->
+    <section id="signup" class="section signup-section">
+        <div class="signup-container">
+            <h2>Create Your Account</h2>
+            <p>Join AeroTech and take your business to the next level.</p>
+            <form id="registerForm" class="signup-form">
+                <div class="input-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="john@company.com">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Create a strong password">
+                </div>
+                <div class="input-group">
+                    <label for="plan">Select Plan</label>
+                    <select id="plan" name="plan">
+                        <option value="starter">Starter - $99/mo</option>
+                        <option value="professional" selected>Professional - $199/mo</option>
+                        <option value="enterprise">Enterprise - Custom</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-full">Create Account</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div>
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80" alt="Modern digital office">
+        </div>
+        <div class="about-text">
+            <p class="small-text">ABOUT AEROTECH</p>
+            <h2>We Build Digital Possibilities</h2>
+            <p>AeroTech Digital Services helps businesses use technology, creativity, and innovation to build a stronger digital presence.</p>
+            <a href="mailto:aerotechdigital89@gmail.com" class="btn">Start A Project</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <p class="small-text">GET IN TOUCH</p>
+        <h2>Let's Build Something Great</h2>
+        <p>Have a project in mind? Contact AeroTech Digital Services today.</p>
+        <a href="mailto:aerotechdigital89@gmail.com" class="btn">📧 Email Us</a>
+        <p class="email">aerotechdigital89@gmail.com</p>
+    </section>
+
+    <!-- Enhanced Notification System -->
+    <div id="notification-container" class="notification-container">
+        <!-- Notifications will be injected here via JS -->
+    </div>
+
+    <!-- NEW: Live Chat Floating Button -->
+    <button id="chat-toggle" class="chat-toggle-btn" aria-label="Open Chat">
+        <i class="fa-solid fa-comment-dots"></i>
+    </button>
+
+    <!-- NEW: Live Chat Window (Hidden by default) -->
+    <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+            <h3><i class="fa-solid fa-robot"></i> AeroTech Support</h3>
+            <button id="close-chat" class="close-chat-btn"><i class="fa-solid fa-times"></i></button>
+        </div>
+        <div class="chat-body" id="chat-body">
+            <div class="message system-message">
+                <p>Hello! Welcome to AeroTech. How can we help you grow your business today?</p>
+            </div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Type your message...">
+            <button id="send-chat" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 AeroTech Digital Services. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+                  </html>
